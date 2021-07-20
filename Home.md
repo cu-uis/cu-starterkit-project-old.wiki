@@ -1,0 +1,25 @@
+This project is currently being used as the upstream for a new version on online.cu.edu, but the structure is being built out in a way that can support other cu.edu sites in the future.
+
+The upstream includes a default configuration making it easier to configure Drupal sites on Pantheon with similar roles and editor experience that meet CU's brand, security and accessibility requirements.
+
+* Users from any campus or system can authenticate using CU's SSO
+* Once a Site Owner is added, the SO can invite additional users to any role
+* Caching is configured to work with Pantheon's Fastly configuration
+* Emails sent from Drupal are routed through SendGrid (email sent through Pantheon's servers are blocked by CU)
+* Standard Roles and Permissions are configured for Content Editing and Media Management with Content Moderation Workflow (CMW)
+* Google Tag Manager is used to add analytics and additional tracking
+
+Some of architecture principles and design patterns used in this configuration include;
+
+* All public facing pages are a Content Type that supports SEO features like meta tags and CMW
+* All images are managed as Media with appropriate sized and formatted derivatives generated for supported devices
+* Content Moderation is used to stage content changes on a live site (Pages, Paragraphs, Images, Forms)
+* Configurations Management is used to stage structural changes (Settings, Menus, Blocks, Taxonomies)
+
+
+
+
+
+
+
+
