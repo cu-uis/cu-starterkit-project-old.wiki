@@ -16,7 +16,11 @@ Some of architecture principles and design patterns used in this configuration i
 * Content Moderation is used to stage content changes on a live site (Pages, Paragraphs, Images, Forms)
 * Configurations Management is used to stage structural changes (Settings, Menus, Blocks, Taxonomies)
 
+Features included to help developers and site builders include;
 
+* Structure and features borrowed from https://github.com/utdk/utdk-project/wiki
+* Environmental Indicator is color coded based on Pantheon Environment
+* A custom UI for Devel Switch User and [Role Test User](https://www.drupal.org/project/role_test_accounts) are included to make role testing easier
 
 
 
