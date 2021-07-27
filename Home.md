@@ -1,8 +1,8 @@
-This project is currently being used as the upstream for a new version on online.cu.edu, but the structure is being built out in a way that can support other cu.edu sites in the future.
+This project is currently being used as the upstream for a new version on online.cu.edu, but the structure is being built out in a way that can support other cu.edu sites (and potentially campus sites) in the future.
 
 The upstream includes a default configuration making it easier to configure Drupal sites on Pantheon with similar roles and editor experience that meet CU's brand, security and accessibility requirements.
 
-* Users from any campus or system can authenticate using CU's SSO
+* Users from any campus or system can authenticate using CU's SSO ([requires additional site level configuration](https://github.com/cu-uis/cu-starterkit-project/wiki/SAML-Configuration))
 * Once a Site Owner is added, the SO can invite additional users to any role
 * Caching is configured to work with Pantheon's Fastly configuration
 * Emails sent from Drupal are routed through SendGrid (email sent through Pantheon's servers are blocked by CU)
