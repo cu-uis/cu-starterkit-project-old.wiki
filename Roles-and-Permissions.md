@@ -12,14 +12,12 @@ This role has no permission to make changes, but authentication using CU's SSO i
 
 ## Content Editor (CE) 
 
-* Can make basic changes to published content without approval workflow, but cannot change the published state of content
-* Can edit copy on existing pages and paragraphs
+* Can edit copy on existing pages and paragraphs in Draft state
 * Can use Restricted HTML functionality in WYSIWYG
-* Can make layouts changes, but this will result in a Draft revision being create that requires a SE or SO to publish the page or schedule the page to be published at a future date and time.
-* Can update Page status to Needs Review which will alert SE and SO via email
-* Can add Media 
+* Can update Page status to Needs Review to alert SEs and SOs via email
+* Can add Media in Draft State
 
-* Cannot publish layout changes to pages without review
+* Cannot make changes to published content without approval workflow
 * Cannot edit content created with Full HTML option
 
 ## Media Editor (ME) 
@@ -27,7 +25,6 @@ This role has no permission to make changes, but authentication using CU's SSO i
 * Can upload new images and update existing images in the Media Library
 * Can update metadata about images making it easier for CE, SE or SO to find and place images in content
 * Can see Media usage
-
 
 * Cannot add images by editing pages or paragraphs
 * Cannot split Media usage. If an image entity is used on multiple pages and paragraphs, updating the image will update the image everywhere it is used.
