@@ -5,9 +5,9 @@ The upstream includes a default configuration making it easier to configure Drup
 * Users from any campus or system can authenticate using CU's SSO ([requires additional site level configuration](https://github.com/cu-uis/cu-starterkit-project/wiki/SAML-Configuration))
 * Once a Site Owner is added, the SO can invite additional users to any role
 * Caching is configured to work with Pantheon's Fastly configuration
-* Emails sent from Drupal are routed through SendGrid (email sent through Pantheon's servers are blocked by CU)
+* Emails sent from Drupal are routed through SendGrid to avoid the issue of email sent directly from Pantheon's servers being blocked by CU and other email services
 * Standard Roles and Permissions are configured for Content Editing and Media Management with Content Moderation Workflow (CMW)
-* Google Tag Manager is used to add analytics and additional tracking
+* Google Tag Manager enabled add should be used to add Google Analytics and any additional tracking to pages
 
 Some of architecture principles and design patterns used in this configuration include;
 
@@ -15,8 +15,9 @@ Some of architecture principles and design patterns used in this configuration i
 * All images are managed as Media with appropriate sized and formatted derivatives generated for supported devices
 * Content Moderation is used to stage content changes on a live site (Pages, Paragraphs, Images, Forms)
 * Configurations Management is used to stage structural changes (Settings, Menus, Blocks, Taxonomies)
+* Customizations can be made to the site by users in the Site Builder role without the need to understand PHP or Composer.  
 
-Features included to help developers and site builders include;
+Features included to help Developers and Site Builders include;
 
 * Structure and features borrowed from https://github.com/utdk/utdk-project/wiki
 * Environmental Indicator is color coded based on Pantheon Environment
