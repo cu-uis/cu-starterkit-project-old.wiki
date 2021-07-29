@@ -10,6 +10,7 @@ Most sites need someone to modify settings managed as YAML while building the si
 
 1. Install https://www.syntevo.com/smartgit  
 1. While connected to the VPN, go to https://gitlab.cu.edu/ode/[PROJECT]
+![Smart Git UI Locations for next steps](/images/smartgit.png)
 1. (1) Click Repository on the left hand menu 
 1. (2) Click the blue Clone button in the upper right 
 1. (3) Copy the URL under Clone with HTTPS
