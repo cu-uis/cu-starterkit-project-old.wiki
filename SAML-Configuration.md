@@ -10,7 +10,7 @@ If you are using the upstream where the simpleSAMLphp library and symlinks have 
 
 1. Contact the system of campus identity management group to start the process of adding your site/application to Identity Provider (IdP)
 1. You will either be asked to generate a certificate or be given one to place in /private/simplesamlphp/cert
-1. Modify /private/simplesamlphp/metadata/saml20-idp-remote.php with the settings provided by you identity management group. The settings should look something like this.
+1. Modify /private/simplesamlphp/metadata/saml20-idp-remote.php with the settings provided by you identity management group. The settings should look something like the following array. The simpleSAMLphp library also provides an XML to config array converter utility. To use this, you must change the simpleSAMLphp admin password in the config.php. The password must be changed to use the Admin UI. Leaving the password as the default leaves the admin UI disabled.
 
 ```
 $metadata['uispingtst_entity'] = array (
@@ -67,7 +67,7 @@ $metadata['uispingtst_entity'] = array (
 );
 ```
 1. Confirm the site can connect to the IdP using /simplesaml/
-1. If there are no issues, do to /admin/config/people/simplesamlphp_auth and check **Activate authentication via SimpleSAMLphp**
+1. If there are no issues, go to /admin/config/people/simplesamlphp_auth and check **Activate authentication via SimpleSAMLphp**
 1. Using Incognito mode or another browser, visit /user. Click the `SSO for CU Staff` link 
 
 You should be able to authenticate with only the Authenticated User role. Either add additional roles to this user while logged in as an admin user or send the user an invite email to join the site with a specific role.
