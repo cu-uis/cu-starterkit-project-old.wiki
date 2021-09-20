@@ -19,6 +19,7 @@ This document provides the necessary information to setup a new developer to con
   * [Docker](#docker)
   * [DDEV](#ddev)
   * [VScode](#vscode)
+  * [Xcode](#Xcode)
 * **[Workflow](#workflow)**
   * [Init](#init)
   * [Branch](#branch)
@@ -55,8 +56,58 @@ To setup your account, follow the instructions here: [CU GitLab - Getting Starte
 ### Git
 
 CU operates an open project space and thus does not have SSO tied into authentication. Your manager or Dev lead will need to invite you to the repos you need. You can either use your personal Github account or setup a new account with your CU credentials.
-  > You will need to add your SSH public key, which you created before, to your account. We also recommend setting this account up with MFA.
+  > You will need to add your SSH public key, which you created above, to your account. We also recommend setting this account up with MFA.
 
 ### Pantheon
 
-  > Most cu.edu websites are hosted on Pantheon. To use Pantheon’s multidev feature, you will need to be added to ArcheType5 organization. This not only gives you access to the Pantheon Dashboard for all CU sites, but it also gives you access to all other ArcheType5 client sites.
+Most cu.edu websites are hosted on Pantheon. To use Pantheon’s multidev feature, you will need to be added to ArcheType5 organization. This not only gives you access to the Pantheon Dashboard for all CU sites, but it also gives you access to all other ArcheType5 client sites.
+> You will need to add your SSH public key, which you created above, to your account. You will also need to create a [Machine Token](https://pantheon.io/docs/machine-tokens) for Terminus to use, but you will need to have [Terminus installed](#terminus) before completing the Machine Token authentication.
+
+
+## Tools
+
+You will need to install some standard tools to be able to develop for CU and contribute code. We currently are DDEV with Docker for our local virtualization. There is not requirement or standard code editor but we recommend VScode as it integrates well with DDEV, Docker and Pantheon. PHPStorm is compatible but is not covered in these steps.
+
+### Homebrew
+
+You should install [Homebrew](https://brew.sh/) in order to manage your local global packages. Follow the instructions listed on their page.
+
+### PHP
+
+You'll need to install the latest PHP and link it with brew to have the latest PHP. Run the following commands to install.
+`brew update`
+`brew install php@7.4`
+`brew link php@7.4`
+`echo 'export PATH="/opt/homebrew/opt/php@7.4/bin:$PATH"' >> ~/.profile`
+`echo 'export PATH="/opt/homebrew/opt/php@7.4/sbin:$PATH"' >> ~/.profile`
+
+### Composer
+
+Composer is our primary build deploy through Pantheon
+
+### Git
+
+### Terminus
+
+You will need to install Terminus to run Commands against Pantheon. Follow the instructions here to install: [Install Terminus](https://pantheon.io/docs/terminus/install)
+
+### Docker
+
+You'll need to download and install [Docker](https://www.docker.com/get-started). If you like you can create a Docker account as well.
+
+### DDEV
+
+You'll need to download and install [DDEV]()
+
+### VScode
+
+### Xcode
+
+
+##Workflow
+
+### Init
+
+### Branch
+
+### Pantheon
