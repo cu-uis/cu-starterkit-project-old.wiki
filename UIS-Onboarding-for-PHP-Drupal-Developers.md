@@ -94,11 +94,13 @@ Composer is our primary build deploy through Pantheon. Run the following command
 
 ### Terminus
 
-You will need to install Terminus to run Commands against Pantheon. The following commands will install the standalone: [Terminus](https://pantheon.io/docs/terminus/install)
+You will need to install [Terminus](https://pantheon.io/docs/terminus/) to run Commands against Pantheon. The following commands will install the standalone:
   * `mkdir ~/terminus && cd ~/terminus` - create a terminus folder in your home directory (~/)
   * ```curl -L https://github.com/pantheon-systems/terminus/releases/download/`curl --silent "https://api.github.com/repos/pantheon-systems/terminus/releases/latest" | perl -nle'print $& while m#"tag_name": "\K[^"]*#g'`/terminus.phar --output terminus``` - get the latest release tag of Terminus | download and save the release as ~/terminus/terminus
   * `chmod +x terminus` - make the file executable
   * `sudo ln -s ~/terminus/terminus /usr/local/bin/terminus` - add a symlink to your local bin directory for the Terminus executable
+
+> Now you can install your Pantheon [Machine Token](https://pantheon.io/docs/machine-tokens).
 
 ### Docker
 
@@ -106,7 +108,9 @@ You'll need to download and install [Docker](https://www.docker.com/get-started)
 
 ### DDEV
 
-You'll need to download and install [DDEV]()
+You'll need to download and install [DDEV](https://ddev.readthedocs.io/en/stable/). The following command will install DDEV:
+  * `brew install drud/ddev/ddev`
+  * `mkcert -install` - As a one-time initialization. You should already have all the browsers you intend to test with installed as it adds the cert to them.
 
 ### VScode
 
