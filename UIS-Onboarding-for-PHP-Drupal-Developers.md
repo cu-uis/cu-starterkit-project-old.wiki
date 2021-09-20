@@ -75,29 +75,29 @@ You should install [Homebrew](https://brew.sh/) in order to manage your local gl
 ### PHP
 
 You'll need to install the latest PHP and link it with brew to have the latest PHP. Run the following commands to install:
-`brew update`
-`brew install php@7.4`
-`brew link --overwrite --force php@7.4`
-`echo 'export PATH="/opt/homebrew/opt/php@7.4/bin:$PATH"' >> ~/.profile`
-`echo 'export PATH="/opt/homebrew/opt/php@7.4/sbin:$PATH"' >> ~/.profile`
-`exec bash -l`
-`php -v` - check to see you are running the correct version
+  * `brew update`
+  * `brew install php@7.4`
+  * `brew link --overwrite --force php@7.4`
+  * `echo 'export PATH="/opt/homebrew/opt/php@7.4/bin:$PATH"' >> ~/.profile`
+  * `echo 'export PATH="/opt/homebrew/opt/php@7.4/sbin:$PATH"' >> ~/.profile`
+  * `exec bash -l`
+  * `php -v` - check to see you are running the correct version
 
 ### Composer
 
 Composer is our primary build deploy through Pantheon. Run the following commands to install:
-`brew update`
-`brew install composer`
+  * `brew update`
+  * `brew install composer`
 
 ### Git
 
 ### Terminus
 
 You will need to install Terminus to run Commands against Pantheon. The following commands will install the standalone: [Terminus](https://pantheon.io/docs/terminus/install)
-`mkdir ~/terminus && cd ~/terminus` - create a terminus folder in your home directory (~/)
-`curl -L https://github.com/pantheon-systems/terminus/releases/download/`curl --silent "https://api.github.com/repos/pantheon-systems/terminus/releases/latest" | perl -nle'print $& while m#"tag_name": "\K[^"]*#g'`/terminus.phar --output terminus` - get the latest release tag of Terminus | download and save the release as ~/terminus/terminus
-`chmod +x terminus` - make the file executable
-`sudo ln -s ~/terminus/terminus /usr/local/bin/terminus` - add a symlink to your local bin directory for the Terminus executable
+  * `mkdir ~/terminus && cd ~/terminus` - create a terminus folder in your home directory (~/)
+  * `curl -L https://github.com/pantheon-systems/terminus/releases/download/`curl --silent "https://api.github.com/repos/pantheon-systems/terminus/releases/latest" | perl -nle'print $& while m#"tag_name": "\K[^"]*#g'`/terminus.phar --output terminus` - get the latest release tag of Terminus | download and save the release as ~/terminus/terminus
+  * `chmod +x terminus` - make the file executable
+  * `sudo ln -s ~/terminus/terminus /usr/local/bin/terminus` - add a symlink to your local bin directory for the Terminus executable
 
 ### Docker
 
