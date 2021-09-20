@@ -2,11 +2,11 @@ This document provides the necessary information to setup a new developer to con
 
 ***
 
-### Table of Contents
+## Table of Contents
 
 * **[Resources](#resources)**
-  * [VPN] (#vpn)
-    * DUO
+  * [VPN](#vpn)
+    * [DUO](#duo)
   * SSH Key Gen
   * Git
   * Gitlab
@@ -31,3 +31,5 @@ You need ensure these resources are setup locally and that you have proper acces
 
 
 ### VPN
+
+CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't already have it installed you can install it here []()
