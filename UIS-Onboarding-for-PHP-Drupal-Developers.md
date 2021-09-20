@@ -8,7 +8,7 @@ This document provides the necessary information to setup a new developer to con
   * [VPN](#vpn)
     * [DUO](#duo)
   * [Gitlab](#gitlab)
-    * [SSH Key Gen](#ssh_key_gen)
+    * [SSH Key Gen](#ssh-key-gen)
   * [Git](#git)
   * [Pantheon](#pantheon)
 * **[Tools](#tools)**
@@ -38,7 +38,7 @@ CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't alrea
 
 > Using Composer within UIS requires changing the VPN configuration from the default to use the FullTunnel option. We recommend using vpn02.cu.edu with the System-FullTunnel_MFA group. This requires Multi-Factor authentication, which CU uses the DUO app for(see below). Once DUO is setup, login with your CU credentials and verify through DUO.
 
-### DUO
+#### DUO
 
 CU suggests using the DUO app for multi-factor authentication with its systems. The DUO app can also be utilized for MFA with other software as well; such as CU's Gitlab system. Go here to get instructions for installing and setting up DUO for CU: [CU DUO](https://www.cu.edu/docs/duo-vpn)
 
@@ -52,3 +52,11 @@ To setup your account, follow the instructions here: [CU GitLab - Getting Starte
 >
 > You will need to setup a local SSH key to use with GitLab, Git and Pantheon. Follow the instruction in CU's Gitlab for the [2048-bit RSA](https://support.gitlab.cu.edu/getting-started/ssh/). *Recommended not to use a passphrase as that may interfere with some processes*
 
+### Git
+
+CU operates an open project space and thus does not SSO tied into authentication. Your manager or Dev lead will need to invite you to the repos you need. You can either use your personal Github account or setup a new account with your CU credentials.
+> You will need to add your SSH public key, which you created before, to your account. We also recommend setting this account up with MFA.
+
+### Pantheon
+
+> Most cu.edu websites are hosted on Pantheon. To use Pantheon’s multidev feature, you will need to be added to ArcheType5 organization. This not only gives you access to the Pantheon Dashboard for all CU sites, but it also gives you access to all other ArcheType5 client sites.
