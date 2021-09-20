@@ -7,22 +7,22 @@ This document provides the necessary information to setup a new developer to con
 * **[Resources](#resources)**
   * [VPN](#vpn)
     * [DUO](#duo)
-  * SSH Key Gen
-  * Git
-  * Gitlab
-  * Pantheon
-* **Tools**
-  * Homebrew
-  * Composer
-  * Git
-  * Terminus
-  * Docker
-  * DDEV
-  * VScode
-* **Workflow**
-  * Init
-  * Branch
-  * Pantheon
+  * [Gitlab](#gitlab)
+    * [SSH Key Gen](#ssh_key_gen)
+  * [Git](#git)
+  * [Pantheon](#pantheon)
+* **[Tools](#tools)**
+  * [Homebrew](#homebrew)
+  * [Composer](#composer)
+  * [Git](#git)
+  * [Terminus](#terminus)
+  * [Docker](#docker)
+  * [DDEV](#ddev)
+  * [VScode](#vscode)
+* **[Workflow](#workflow)**
+  * [Init](#init)
+  * [Branch](#branch)
+  * [Pantheon](#pantheon)
 
 
 ***
@@ -41,3 +41,14 @@ CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't alrea
 ### DUO
 
 CU suggests using the DUO app for multi-factor authentication with its systems. The DUO app can also be utilized for MFA with other software as well; such as CU's Gitlab system. Go here to get instructions for installing and setting up DUO for CU: [CU DUO](https://www.cu.edu/docs/duo-vpn)
+
+### GitLab
+
+CU utilizes a private GitLab hosted solution located here: [CU GitLab](https://gitlab.cu.edu/). You will need to request access to the projects and repos necessary to do your work. The support for CU's GitLab can be located here: [CU GitLab Support](https://support.gitlab.cu.edu/).
+
+To setup your account, follow the instructions here: [CU GitLab - Getting Started](https://support.gitlab.cu.edu/getting-started/).
+
+> #### SSH Key Gen
+>
+> You will need to setup a local SSH key to use with GitLab, Git and Pantheon. Follow the instruction in CU's Gitlab for the [2048-bit RSA](https://support.gitlab.cu.edu/getting-started/ssh/). *Recommended not to use a passphrase as that may interfere with some processes*
+
