@@ -96,7 +96,7 @@ Composer is our primary build deploy through Pantheon. Run the following command
 
 You will need to install Terminus to run Commands against Pantheon. The following commands will install the standalone: [Terminus](https://pantheon.io/docs/terminus/install)
   * `mkdir ~/terminus && cd ~/terminus` - create a terminus folder in your home directory (~/)
-  * `curl -L https://github.com/pantheon-systems/terminus/releases/download/`curl --silent "https://api.github.com/repos/pantheon-systems/terminus/releases/latest" | perl -nle'print $& while m#"tag_name": "\K[^"]*#g'`/terminus.phar --output terminus` - get the latest release tag of Terminus | download and save the release as ~/terminus/terminus
+  * ```curl -L https://github.com/pantheon-systems/terminus/releases/download/`curl --silent "https://api.github.com/repos/pantheon-systems/terminus/releases/latest" | perl -nle'print $& while m#"tag_name": "\K[^"]*#g'`/terminus.phar --output terminus``` - get the latest release tag of Terminus | download and save the release as ~/terminus/terminus
   * `chmod +x terminus` - make the file executable
   * `sudo ln -s ~/terminus/terminus /usr/local/bin/terminus` - add a symlink to your local bin directory for the Terminus executable
 
