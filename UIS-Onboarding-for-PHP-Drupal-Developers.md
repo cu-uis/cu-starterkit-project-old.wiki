@@ -70,7 +70,8 @@ You will need to install some standard tools to be able to develop for CU and co
 
 ### Homebrew
 
-You should install [Homebrew](https://brew.sh/) in order to manage your local global packages. Follow the instructions listed on their page.
+You should install [Homebrew](https://brew.sh/) in order to manage your local global packages. The following command will install:
+  * `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 ### PHP
 
