@@ -48,15 +48,15 @@ CU utilizes a private GitLab hosted solution located here: [CU GitLab](https://g
 
 To setup your account, follow the instructions here: [CU GitLab - Getting Started](https://support.gitlab.cu.edu/getting-started/).
 
-> #### SSH Key Gen
->
-> You will need to setup a local SSH key to use with GitLab, Git and Pantheon. Follow the instruction in CU's Gitlab for the [2048-bit RSA](https://support.gitlab.cu.edu/getting-started/ssh/). *Recommended not to use a passphrase as that may interfere with some processes*
+  > #### SSH Key Gen
+  >
+  > You will need to setup a local SSH key to use with GitLab, Git and Pantheon. Follow the instruction in CU's Gitlab for the [2048-bit RSA](https://support.gitlab.cu.edu/getting-started/ssh/). *Recommended not to use a passphrase as that may interfere with some processes*
 
 ### Git
 
-CU operates an open project space and thus does not SSO tied into authentication. Your manager or Dev lead will need to invite you to the repos you need. You can either use your personal Github account or setup a new account with your CU credentials.
-> You will need to add your SSH public key, which you created before, to your account. We also recommend setting this account up with MFA.
+CU operates an open project space and thus does not have SSO tied into authentication. Your manager or Dev lead will need to invite you to the repos you need. You can either use your personal Github account or setup a new account with your CU credentials.
+  > You will need to add your SSH public key, which you created before, to your account. We also recommend setting this account up with MFA.
 
 ### Pantheon
 
-> Most cu.edu websites are hosted on Pantheon. To use Pantheon’s multidev feature, you will need to be added to ArcheType5 organization. This not only gives you access to the Pantheon Dashboard for all CU sites, but it also gives you access to all other ArcheType5 client sites.
+  > Most cu.edu websites are hosted on Pantheon. To use Pantheon’s multidev feature, you will need to be added to ArcheType5 organization. This not only gives you access to the Pantheon Dashboard for all CU sites, but it also gives you access to all other ArcheType5 client sites.
