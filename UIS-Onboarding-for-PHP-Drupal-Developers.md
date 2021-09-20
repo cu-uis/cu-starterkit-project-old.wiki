@@ -29,15 +29,15 @@ This document provides the necessary information to setup a new developer to con
 
 ## Resources
 
-You need ensure these resources are setup locally and that you have proper access before you can continue further. CU utilizes SSO for most of its systems, so you will need a CU login to start out with. With SSO, most of the resources will require you to submit a request to get access and may take several days before access is granted. Work with your manager or fellow developers to insure you have the proper access and permissions to each resource.
+  You need ensure these resources are setup locally and that you have proper access before you can continue further. CU utilizes SSO for most of its systems, so you will need a CU login to start out with. With SSO, most of the resources will require you to submit a request to get access and may take several days before access is granted. Work with your manager or fellow developers to insure you have the proper access and permissions to each resource.
 
 
 ### VPN
 
-CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't already have it installed you can install it here [CU helpdesk](https://www.cu.edu/docs/cisco-anyconnect-vpn-guide-mac-os-x).
+  CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't already have it installed you can install it here [CU helpdesk](https://www.cu.edu/docs/cisco-anyconnect-vpn-guide-mac-os-x).
 
-Using Composer within UIS requires changing the VPN configuration from the default to use the FullTunnel option. We recommend using vpn02.cu.edu with the System-FullTunnel_MFA group. This requires Multi-Factor authentication, which CU uses the DUO app for(see below). Once DUO is setup, login with your CU credentials and verify through DUO.
+  Using Composer within UIS requires changing the VPN configuration from the default to use the FullTunnel option. We recommend using vpn02.cu.edu with the System-FullTunnel_MFA group. This requires Multi-Factor authentication, which CU uses the DUO app for(see below). Once DUO is setup, login with your CU credentials and verify through DUO.
 
 ### DUO
 
-CU suggests using the DUO app for multi-factor authentication with its systems. The DUO app can also be utilized for MFA with other software as well; such as CU's Gitlab system. Go here to get instructions for installing and setting up DUO for CU: [CU DUO](https://www.cu.edu/docs/duo-vpn)
+  CU suggests using the DUO app for multi-factor authentication with its systems. The DUO app can also be utilized for MFA with other software as well; such as CU's Gitlab system. Go here to get instructions for installing and setting up DUO for CU: [CU DUO](https://www.cu.edu/docs/duo-vpn)
