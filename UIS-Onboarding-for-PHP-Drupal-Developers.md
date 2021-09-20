@@ -53,9 +53,11 @@ To setup your account, follow the instructions here: [CU GitLab - Getting Starte
   >
   > You will need to setup a local SSH key to use with GitLab, Git and Pantheon. Follow the instruction in CU's Gitlab for the [2048-bit RSA](https://support.gitlab.cu.edu/getting-started/ssh/). *Recommended not to use a passphrase as that may interfere with some processes*
 
+Each Drupal project hosted on Pantheon that is developed by UIS uses a GitLab project “in front of” the git repo of the dev site instance on Panhteon. Merges to master are deployed to Pantheon using secrets stored in GitLab’s CI/CD variables.
+
 ### Git
 
-CU operates an open project space and thus does not have SSO tied into authentication. Your manager or Dev lead will need to invite you to the repos you need. You can either use your personal Github account or setup a new account with your CU credentials.
+Because Patheon cannot access a GitLab instance that requires a VPN connection, we host our upstream at [https://github.com/cu-uis/cu-starterkit-project](https://github.com/cu-uis/cu-starterkit-project). The structure of this is modelled after [https://github.com/utdk/](https://github.com/utdk/). GitHub does not use a CU specific account. You will need to share your personal GitHub account or create a CU specific account to access this project.
   > You will need to add your SSH public key, which you created above, to your account. We also recommend setting this account up with MFA.
 
 ### Pantheon
