@@ -176,6 +176,17 @@ For the initial setup of the project, please be sure you have installed the nece
   6. Now you can create your DDEV integration with Pantheon by following the instructions here: https://ddev.readthedocs.io/en/stable/users/providers/pantheon/. Since we are using GitLab you can skip the steps with getting the Pantheon code base (steps 5-7). In step 8 it is recommended that you create a `pantheon.yaml` for each environment appropriately such as; 'pantheon-dev.yaml, pantheon-test.yaml, pantheon-live.yaml'.
      * Once your Pantheon files are created run `ddev restart` and then pull down the Pantheon Dev files and DB `ddev pull pantheon-dev`. You may need to run `ddev auth ssh` to connect first.
      * Now you should have a local copy of the Pantheon Dev site. Now run `ddev launch` to launch the site locally.
+  7. At this stage we recommend you setup your `settings.local.php` file for debug. Here are some recommendations for adding to the file:
+     * There is a `/sites/development.services.local.yml` you can use for local development services. This turns on more debugging options for Twig.
+     * We also recommend adding the following to the end of your file as well: ```// Change kint max_depth setting.
+if (class_exists('Kint')) {
+    // Set the max_depth to prevent out-of-memory.
+    \Kint::$max_depth = 6;
+}
+
+// WebP - https://www.drupal.org/project/webp/issues/3186383
+$config['image.settings']['allow_insecure_derivatives'] = TRUE;```
+
 
 
 
