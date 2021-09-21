@@ -26,6 +26,9 @@ This document provides the necessary information to setup a new developer to con
   * [Branch](#branch)
   * [Pantheon](#pantheon-1)
   * [Patches](#patches)
+  * [Drupal.org](#drupal-org)
+  * [CU Brand Guides](#cu-brand-guides)
+  * [Barrio and Bootstrap 5](#barrio-and-bootstrap-5)
 
 
 ***
@@ -225,6 +228,13 @@ Here are the typical steps for developing a new feature:
      * `git add <FILES>`
      * `git commit -m "Live config changes."`
      * `git push`
+> This is a good time to check if there were changes merged into master.
+>   * `git checkout master`
+>   * `git fetch`
+>   * `git pull` - if there are any changes, do the following to merge them into your BRANCH
+>   * `git checkout BRANCH`
+>   * `git merge origin/master`
+>   * `git push`
   9. Once you have pushed all of your commits, go into GitLab and create a Merge request to `master` ensuring it closes your issue. You can assign a reviewer if you would like another developer to look at your changes. Then merge your changes and resolve any conflicts if necessary.
   10. Go into Pantheon Dev Dashboard and make sure your merge was included by looking at the `</> Code` screen.
      * At this time our pipelines are not import configs automatically so will need to import them yourself: `terminus drush afba1bef-c07f-4e0b-ace7-496917014603.dev -- config:import`
@@ -233,7 +243,29 @@ Here are the typical steps for developing a new feature:
 
 ### Pantheon
 
+Pantheon has a Multidev process that allows us to spin up an instance for special cases. You can also spin one up based on a branch. To do this, follow the steps below:
+
+  1. Create your branch in GitLab and push all your changes you wish to test/view.
+  2. Push the branch to the Git repo: `git push pantheon BRANCH`
+  3. Then go into Pantheon Dev Dashboard and create a Multidev environment from the branch you just pushed.
+
 
 ### Patches
 
 Because Pantheon is constantly rebuilding code artifacts for each project, patches need to be applied by Composer. The easiest and most productive way to do that is to add the patch we are using to a Drupal.org issue. This will then run any tests of the patched version on Drupal.org as well as continue applying the patch to each future release. If the patch fails on a new release, we can either update the patch or pin the module to a specific version in Composer. Moving a patches contrib module to the `/modules/custom` directory and removing it from Composer "hides” this module from the build process and security scans that rely on the Composer manifest files. Our process for maintaining Drupal requires being able to use commands like `composer outdated "drupal/*"` and `composer update drupal/modulename --with-dependencies` which do not work when contrib modules are treated like custom modules in the codebase.
+
+
+### Drupal.org
+
+CU Boulder was often recognized as a top, non-agency contributor to Drupal 7. For Drupal.org’s credit system to work, each developer needs to add the University of Colorado organization to the Work section of their profile.
+
+
+### CU Brand Guides
+
+  * https://www.cu.edu/university-relations/style-guidelines
+  * https://www.cu.edu/brand-and-identity-guidelines
+
+### Barrio and Bootstrap 5
+
+The CU D8 sites developed by ArcheType 5 still use a gulp process to generate CSS from SASS. That is documented at https://gitlab.cu.edu/ode/online-cu/-/wikis/Theming While the new, D9 build is also using a Barrio sub-theme, very little theming has been done so there is still time to evaluate different base theme options. The D9 Barrio sub-theme is utilizing Bootstrap 5, which is not completely integrated at this time. We also are using the `Drupal/simple_styleguide` module to generate the bootstrap components and patterns used, which can be seen publicly at https://online-d9-dev.cu.edu/simple-styleguide.
+
