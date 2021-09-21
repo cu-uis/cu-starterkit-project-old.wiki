@@ -119,6 +119,9 @@ You'll need to download and install [DDEV](https://ddev.readthedocs.io/en/stable
   * `brew install drud/ddev/ddev`
   * `mkcert -install` - As a one-time initialization. You should already have all the browsers you intend to test with installed as it adds the cert to them.
 
+> Each project is currently configured with default DDEV settings for local development in the `.ddev` directory. Once you follow the steps to configure a [Machine Token](https://pantheon.io/docs/machine-tokens) on Pantheon, you’ll be able to use commands like `ddev pull pantheon` to reclone your local development instance from the latest backup of the Pantheon instance specified in your `.dev/providers/pantheon.yml` configuration
+
+
 ### VScode
 
 We recommend using [VScode](https://code.visualstudio.com/) for code editing. We'll go over project setup below in the [Workflow](#workflow).
@@ -134,8 +137,6 @@ We recommend using [VScode](https://code.visualstudio.com/) for code editing. We
 ## Workflow
 
 The Workflow section will cover initial project setup as well as CU's branch flow for the project and Pantheon's integration processes/workflows.
-
-> Each project is currently configured with default DDEV settings for local development in the `.ddev` directory. Once you follow the steps to configure a [Machine Token](https://pantheon.io/docs/machine-tokens) on Pantheon, you’ll be able to use commands like `ddev pull pantheon` to reclone your local development instance from the latest backup of the Pantheon instance specified in your `.dev/providers/pantheon.yml` configuration
 
 ### Init
 
