@@ -99,7 +99,7 @@ Composer is our primary build deploy through Pantheon. Run the following command
 
 ### Git
 
-Is used for all of our development and you should have a base understanding of it. First check to see if you Git installed by running `git --version` in Terminal. If it is not installed, use the following commands to install:
+Git is used for all of our development and you should have a base understanding of it. First check to see if you have Git installed by running `git --version` in Terminal. If it is not installed, use the following commands to install:
   * `brew update`
   * `brew install git`
 
