@@ -107,7 +107,7 @@ You will need to install [Terminus](https://pantheon.io/docs/terminus/) to run C
   * `chmod +x terminus` - make the file executable
   * `sudo ln -s ~/terminus/terminus /usr/local/bin/terminus` - add a symlink to your local bin directory for the Terminus executable
 
-> Now you can install your Pantheon [Machine Token](https://pantheon.io/docs/machine-tokens). *BE SURE TO SAVE YOUR TOKEN STRING, AS YOU WILL NEED IT AGAIN.*
+> Now you can install your Pantheon [Machine Token](https://pantheon.io/docs/machine-tokens). _**BE SURE TO SAVE YOUR TOKEN STRING, AS YOU WILL NEED IT AGAIN.**_
 
 ### Docker
 
