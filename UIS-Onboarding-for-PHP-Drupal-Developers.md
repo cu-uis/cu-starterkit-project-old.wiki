@@ -132,6 +132,8 @@ We recommend using [VScode](https://code.visualstudio.com/) for code editing. We
 
 ## Workflow
 
+The Workflow section will cover initial project setup as well as CU's branch flow for the project and Pantheon's integration processes/workflows.
+
 ### Init
 
 ### Branch
