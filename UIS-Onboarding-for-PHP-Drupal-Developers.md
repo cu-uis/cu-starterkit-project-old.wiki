@@ -178,14 +178,16 @@ For the initial setup of the project, please be sure you have installed the nece
      * Now you should have a local copy of the Pantheon Dev site. Now run `ddev launch` to launch the site locally.
   7. At this stage we recommend you setup your `settings.local.php` file for debug. Here are some recommendations for adding to the file:
      * There is a `/sites/development.services.local.yml` you can use for local development services. This turns on more debugging options for Twig.
-     * We also recommend adding the following to the end of your file as well: ```// Change kint max_depth setting.
+     * We also recommend adding the following to the end of your file as well:
+```// Change kint max_depth setting.
 if (class_exists('Kint')) {
     // Set the max_depth to prevent out-of-memory.
     \Kint::$max_depth = 6;
 }
 
 // WebP - https://www.drupal.org/project/webp/issues/3186383
-$config['image.settings']['allow_insecure_derivatives'] = TRUE;```
+$config['image.settings']['allow_insecure_derivatives'] = TRUE;
+```
 
 
 
