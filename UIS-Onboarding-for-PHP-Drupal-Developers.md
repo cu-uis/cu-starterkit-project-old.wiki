@@ -165,6 +165,13 @@ For the initial setup of the project, please be sure you have installed the nece
   4. Use the following command to clone the repository to your `~/Sites` directory. Git will create a directory as part of the clone, so you don't need to create one: `git clone git@gitlab.cu.edu:ode/online-cu-starterkit.git`
      * If you run into permission problems, check your SSH key setup. If the clone starts but can't complete, confirm that you have a current version of Git.
   5. Initiate your DDEV project:
+     * `cd online-cu-starterkit`
+     * `dude config' - fill out questions in the config setup
+        1. Project name: D9-online-cu
+        2. Docroot location: web
+        3. Project type: drupal9
+     * `ddev start`
+        1. If you get the `docker-compose v2` issue then either uncheck the option in your Docker desktop `Settings -> Experimental Features` and restart Docker or run `docker-compose disable-v2` in Terminal. Then re-run `dude start`. You may be asked to power off and get updates, which is fine.
      * `ddev composer install`
      * `ddev launch`
 
