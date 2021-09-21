@@ -188,7 +188,7 @@ if (class_exists('Kint')) {
 // WebP - https://www.drupal.org/project/webp/issues/3186383
 $config['image.settings']['allow_insecure_derivatives'] = TRUE;
 ```
-
+  8. If you're feeling lucky you can also setup [x-debug](https://ddev.readthedocs.io/en/stable/users/step-debugging/#visual-studio-code-vscode-debugging-setup).
 
 
 
