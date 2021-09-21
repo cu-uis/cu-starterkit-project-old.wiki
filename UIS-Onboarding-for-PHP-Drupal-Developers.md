@@ -111,6 +111,7 @@ The `--global` option sets these values for all projects you manage with Git.
 
 To set a default editor for commit messages:
   * `git config --global core.editor nano`
+
 Replace `nano` with your preferred text editor or IDE. For example, `atom` or `code` (for VScode).
 
 > Here is a good [cheat sheet](https://ohshitgit.com) for correcting some issues you may come across.
