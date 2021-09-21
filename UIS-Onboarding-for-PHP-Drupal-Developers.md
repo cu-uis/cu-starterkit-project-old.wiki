@@ -164,7 +164,9 @@ For the initial setup of the project, please be sure you have installed the nece
   3. Login to the GitLab project [online-cu-starterkit](https://gitlab.cu.edu/ode/online-cu-starterkit) and copy the Clone with SSH option from the project details navigation. `git@gitlab.cu.edu:ode/online-cu-starterkit.git`
   4. Use the following command to clone the repository to your `~/Sites` directory. Git will create a directory as part of the clone, so you don't need to create one: `git clone git@gitlab.cu.edu:ode/online-cu-starterkit.git`
     * If you run into permission problems, check your SSH key setup. If the clone starts but can't complete, confirm that you have a current version of Git.
-  5. 
+  5. Initiate your DDEV project:
+    * `ddev composer install`
+    * `ddev launch`
 
 
 ### Branch
