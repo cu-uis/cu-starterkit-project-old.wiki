@@ -26,7 +26,7 @@ This document provides the necessary information to setup a new developer to con
   * [Branch](#branch)
   * [Pantheon](#pantheon-1)
   * [Patches](#patches)
-  * [Drupal.org](#drupal-org)
+  * [Drupal.org](#drupalorg)
   * [CU Brand Guides](#cu-brand-guides)
   * [Barrio and Bootstrap 5](#barrio-and-bootstrap-5)
 
