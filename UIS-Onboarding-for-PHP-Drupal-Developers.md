@@ -15,7 +15,7 @@ This document provides the necessary information to setup a new developer to con
   * [Homebrew](#homebrew)
   * [PHP](#php)
   * [Composer](#composer)
-  * [Git](#git)
+  * [Git](#git-1)
   * [Terminus](#terminus)
   * [Docker](#docker)
   * [DDEV](#ddev)
@@ -24,7 +24,7 @@ This document provides the necessary information to setup a new developer to con
 * **[Workflow](#workflow)**
   * [Init](#init)
   * [Branch](#branch)
-  * [Pantheon](#pantheon)
+  * [Pantheon](#pantheon-1)
 
 
 ***
