@@ -25,6 +25,7 @@ This document provides the necessary information to setup a new developer to con
   * [Init](#init)
   * [Branch](#branch)
   * [Pantheon](#pantheon-1)
+  * [Patches](#patches)
 
 
 ***
@@ -231,3 +232,8 @@ Here are the typical steps for developing a new feature:
 
 
 ### Pantheon
+
+
+### Patches
+
+Because Pantheon is constantly rebuilding code artifacts for each project, patches need to be applied by Composer. The easiest and most productive way to do that is to add the patch we are using to a Drupal.org issue. This will then run any tests of the patched version on Drupal.org as well as continue applying the patch to each future release. If the patch fails on a new release, we can either update the patch or pin the module to a specific version in Composer. Moving a patches contrib module to the `/modules/custom` directory and removing it from Composer "hides” this module from the build process and security scans that rely on the Composer manifest files. Our process for maintaining Drupal requires being able to use commands like `composer outdated "drupal/*"` and `composer update drupal/modulename --with-dependencies` which do not work when contrib modules are treated like custom modules in the codebase.
