@@ -173,7 +173,10 @@ For the initial setup of the project, please be sure you have installed the nece
      * `ddev start`
         1. If you get the `docker-compose v2` issue then either uncheck the option in your Docker desktop `Settings -> Experimental Features` and restart Docker or run `docker-compose disable-v2` in Terminal. Then re-run `ddev start`. You may be asked to power off and get updates, which is fine.
      * `ddev composer install`
-     * `ddev launch`
+  6. Now you can create your DDEV integration with Pantheon by following the instructions here: https://ddev.readthedocs.io/en/stable/users/providers/pantheon/. Since we are using GitLab you can skip the steps with getting the Pantheon code base (steps 5-7). In step 8 it is recommended that you create a `pantheon.yaml` for each environment appropriately such as; 'pantheon-dev.yaml, pantheon-test.yaml, pantheon-live.yaml'.
+     * Once your Pantheon files are created run `ddev restart` and then pull down the Pantheon Dev files and DB `ddev pull pantheon-dev`. You may need to run `ddev auth ssh` to connect first.
+     * Now you should have a local copy of the Pantheon Dev site. Now run `ddev launch` to launch the site locally.
+
 
 
 ### Branch
