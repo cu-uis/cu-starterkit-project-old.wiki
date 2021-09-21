@@ -99,6 +99,12 @@ Composer is our primary build deploy through Pantheon. Run the following command
 
 ### Git
 
+Is used for all of our development and you should have a base understanding of it. First check to see if you Git installed by running `git --version` in Terminal. If it is not installed, use the following commands to install:
+  * `brew update`
+  * `brew install git`
+
+> Here is a good [cheat sheet](https://ohshitgit.com) for correcting some issues you may come across.
+
 ### Terminus
 
 You will need to install [Terminus](https://pantheon.io/docs/terminus/) to run Commands against Pantheon. The following commands will install the standalone:
