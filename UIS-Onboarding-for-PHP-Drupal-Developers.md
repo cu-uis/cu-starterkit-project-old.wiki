@@ -19,7 +19,7 @@ This document provides the necessary information to setup a new developer to con
   * [Terminus](#terminus)
   * [Docker](#docker)
   * [DDEV](#ddev)
-  * [VScode](#vscode)
+  * [Visual Studio Code](#vscode)
   * [Xcode](#Xcode)
 * **[Workflow](#workflow)**
   * [Init](#init)
@@ -103,6 +103,16 @@ Git is used for all of our development and you should have a base understanding 
   * `brew update`
   * `brew install git`
 
+You should also config your Git with your Name and Email. You can do this either locally or globally.
+  * `git config --global user.name "<MY-NAME>"`
+  * `git config --global user.email "<MY-CU-EMAIL>"`
+
+The `--global` option sets these values for all projects you manage with Git.
+
+To set a default editor for commit messages:
+  * `git config --global core.editor nano`
+Replace `nano` with your preferred text editor or IDE. For example, `atom` or `code` (for VScode).
+
 > Here is a good [cheat sheet](https://ohshitgit.com) for correcting some issues you may come across.
 
 ### Terminus
@@ -130,7 +140,7 @@ You'll need to download and install [DDEV](https://ddev.readthedocs.io/en/stable
 
 ### VScode
 
-We recommend using [VScode](https://code.visualstudio.com/) for code editing. We'll go over project setup below in the [Workflow](#workflow).
+We recommend using [Visual Studio Code(VScode)](https://code.visualstudio.com/) for code editing. We'll go over project setup below in the [Workflow](#workflow).
 
 ### Xcode
 
