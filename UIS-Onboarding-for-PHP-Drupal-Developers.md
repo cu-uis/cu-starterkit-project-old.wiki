@@ -145,7 +145,7 @@ We recommend using [Visual Studio Code(VScode)](https://code.visualstudio.com/) 
 
 ### Xcode
 
-[Xcode](https://developer.apple.com/xcode/) is recommended if you're interested in some of the iOS features or tools that used to be in OSx but now reside in Xcode.app. Tools such as [FileMerge](https://apple.stackexchange.com/questions/42345/where-can-i-download-filemerge-the-app-for-comparing-two-tools-and-merging-the).
+[Xcode](https://developer.apple.com/xcode/) is recommended if you're interested in some of the iOS features or tools that used to be in OSx but now reside in Xcode.app. Tools such as [FileMerge](https://apple.stackexchange.com/questions/42345/where-can-i-download-filemerge-the-app-for-comparing-two-tools-and-merging-the) which a great option for File and Directory comparisons.
 
 
 ***
@@ -193,5 +193,41 @@ $config['image.settings']['allow_insecure_derivatives'] = TRUE;
 
 
 ### Branch
+
+We use a standard [Git Branch Workflow](https://guides.github.com/introduction/flow/) with a specific naming convention due to GitLab and Pantheon. GitLab will automatically track work on branches that begin with the issue number, but Pantheon limits multidev name length. To facilitate both, we use a simple branch naming convention of `[ISSUE NUMBER]-f` for feature, `-b` for bug and `–s` for security.
+
+Here are the typical steps for developing a new feature:
+  1. `git checkout master`
+  2. `git fetch`
+  3. `git pull`
+  4. Get the latest DB and files from Pantheon Dev.
+     * Go to Pantheon Dev Dashboard as well as Drupal Admin.
+     * Check to make sure there are no configuration synchronizations outstanding. If there are, discuss with team and see if you can import them or not.
+     * Go to the Pantheon Dashboard to check when the last backup was done. If it has been awhile then do a new back up.
+     * Then pull down files and DB locally: `ddev pull pantheon-dev`
+  5. Go into GitLab and identify the issue you will be working and change status to `Doing`. If there isn't a ticket, then create one.
+  6. Then create a new Git branch with the proper issue tracking info: `git checkout -b 007-f`
+  7. Make your changes and commit changes to upstream repo:
+     * `git add <FILES>`
+     * `git commit -m "DESCRIPTIVE MESSAGES OF CHANGES."`
+     * `git push` - if you haven't associated an upstream already it will notify you and give you the proper `git command` to run.
+  8. Capture any config changes locally and add them as a commit as well.
+     * `ddev drush config:export --destination=/var/www/html/web/sites/default/files/sync`
+     * Do a directory compare between the codebase configs `/config` and your recently exported at `/sites/default/files/sync`. Move files from `/sites/default/files/sync` to `/config` that you want to include with your work.
+     * `git add <FILES>`
+     * `git commit -m "DESCRIPTIVE MESSAGES OF CHANGES."`
+     * `git push`
+  8. Before doing a merge, you will need to grab any outstanding config changes from live. You can use terminus commands to export those to a temp directory and then SFTP in to get them locally. The following steps are an example to pull them locally and add the changes into your work.
+     * `terminus drush afba1bef-c07f-4e0b-ace7-496917014603.live -- config:export --destination=/tmp/drush-/config -y`
+     * Connect with your SFTP client using Pantheon's connection info and copy the files locally.
+     * Run a directory comparison and add/remove the changes to the codebase `/config`.
+     * `git add <FILES>`
+     * `git commit -m "Live config changes."`
+     * `git push`
+  9. Once you have pushed all of your commits, go into GitLab and create a Merge request to `master` ensuring it closes your issue. You can assign a reviewer if you would like another developer to look at your changes. Then merge your changes and resolve any conflicts if necessary.
+  10. Go into Pantheon Dev Dashboard and make sure your merge was included by looking at the `</> Code` screen.
+     * At this time our pipelines are not import configs automatically so will need to import them yourself: `terminus drush afba1bef-c07f-4e0b-ace7-496917014603.dev -- config:import`
+  11. Login to the Pantheon Dev site and clear caches, then check for your changes. If everything is there you can go back and delete your branch in GitLab and locally.
+
 
 ### Pantheon
