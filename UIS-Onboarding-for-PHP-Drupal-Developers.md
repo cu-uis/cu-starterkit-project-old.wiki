@@ -13,6 +13,7 @@ This document provides the necessary information to setup a new developer to con
   * [Pantheon](#pantheon)
 * **[Tools](#tools)**
   * [Homebrew](#homebrew)
+  * [PHP](#php)
   * [Composer](#composer)
   * [Git](#git)
   * [Terminus](#terminus)
@@ -27,6 +28,7 @@ This document provides the necessary information to setup a new developer to con
 
 
 ***
+
 
 ## Resources
 
@@ -64,6 +66,9 @@ Because Patheon cannot access a GitLab instance that requires a VPN connection, 
 
 Most cu.edu websites are hosted on Pantheon. To use Pantheon’s multidev feature, you will need to be added to ArcheType5 organization. This not only gives you access to the Pantheon Dashboard for all CU sites, but it also gives you access to all other ArcheType5 client sites.
 > You will need to add your SSH public key, which you created above, to your account. You will also need to create a [Machine Token](https://pantheon.io/docs/machine-tokens) for Terminus to use, but you will need to have [Terminus installed](#terminus) before completing the Machine Token authentication.
+
+
+***
 
 
 ## Tools
@@ -106,7 +111,7 @@ You will need to install [Terminus](https://pantheon.io/docs/terminus/) to run C
 
 ### Docker
 
-You'll need to download and install [Docker](https://www.docker.com/get-started). If you like you can create a Docker account as well.
+You'll need to download and install [Docker](https://www.docker.com/get-started). If you like, you can create a Docker account as well.
 
 ### DDEV
 
@@ -116,10 +121,16 @@ You'll need to download and install [DDEV](https://ddev.readthedocs.io/en/stable
 
 ### VScode
 
+We recommend using [VScode](https://code.visualstudio.com/) for code editing. We'll go over project setup below in the [Workflow](#workflow).
+
 ### Xcode
 
+[Xcode](https://developer.apple.com/xcode/) is recommended if you're interested in some of the iOS features or tools that used to be in OSx but now reside in Xcode.app. Tools such as [FileMerge](https://apple.stackexchange.com/questions/42345/where-can-i-download-filemerge-the-app-for-comparing-two-tools-and-merging-the).
 
-##Workflow
+
+***
+
+## Workflow
 
 ### Init
 
