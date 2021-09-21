@@ -130,11 +130,20 @@ We recommend using [VScode](https://code.visualstudio.com/) for code editing. We
 
 ***
 
+
 ## Workflow
 
 The Workflow section will cover initial project setup as well as CU's branch flow for the project and Pantheon's integration processes/workflows.
 
+> Each project is currently configured with default DDEV settings for local development in the `.ddev` directory. Once you follow the steps to configure a [Machine Token](https://pantheon.io/docs/machine-tokens) on Pantheon, you’ll be able to use commands like `ddev pull pantheon` to reclone your local development instance from the latest backup of the Pantheon instance specified in your `.dev/providers/pantheon.yml` configuration
+
 ### Init
+
+For the initial setup of the project, please be sure you have installed the necessary resources/tools from above. 
+
+1. Setup a local directory to hold your development repos. We will use `~/Sites/` for our purposes here.
+2. 
+
 
 ### Branch
 
