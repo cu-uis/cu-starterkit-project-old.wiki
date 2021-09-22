@@ -214,7 +214,7 @@ Here are the typical steps for developing a new feature:
   7. Make your changes and commit changes to upstream repo:
      * `git add <FILES>`
      * `git commit -m "DESCRIPTIVE MESSAGES OF CHANGES."`
-     * `git push` - if you haven't associated an upstream already it will notify you and give you the proper `git command` to run.
+     * `git push` - if you haven't associated an upstream already it will notify you and give you the proper `git command` to run, such as; `git push --set-upstream origin 007-f`
   8. Capture any config changes locally and add them as a commit as well.
      * `ddev drush config:export --destination=/var/www/html/web/sites/default/files/sync`
      * Do a directory compare between the codebase configs `/config` and your recently exported at `/sites/default/files/sync`. Move files from `/sites/default/files/sync` to `/config` that you want to include with your work.
