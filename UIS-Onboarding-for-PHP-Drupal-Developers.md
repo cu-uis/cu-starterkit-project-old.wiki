@@ -222,7 +222,7 @@ Here are the typical steps for developing a new feature:
      * `git commit -m "DESCRIPTIVE MESSAGES OF CHANGES."`
      * `git push`
   8. Before doing a merge, you will need to grab any outstanding config changes from live. You can use terminus commands to export those to a temp directory and then SFTP in to get them locally. The following steps are an example to pull them locally and add the changes into your work.
-     * `terminus drush afba1bef-c07f-4e0b-ace7-496917014603.live -- config:export --destination=/tmp/drush-/config -y`
+     * `terminus drush XXXXXX-XXXX-XXXX-XXXX-XXXXXX.live -- config:export --destination=/tmp/drush-/config -y` - replace X's with correct ID
      * Connect with your SFTP client using Pantheon's connection info and copy the files locally.
      * Run a directory comparison and add/remove the changes to the codebase `/config`.
      * `git add <FILES>`
@@ -237,7 +237,7 @@ Here are the typical steps for developing a new feature:
 >   * `git push`
   9. Once you have pushed all of your commits, go into GitLab and create a Merge request to `master` ensuring it closes your issue. You can assign a reviewer if you would like another developer to look at your changes. Then merge your changes and resolve any conflicts if necessary.
   10. Go into Pantheon Dev Dashboard and make sure your merge was included by looking at the `</> Code` screen.
-     * At this time our pipelines are not import configs automatically so will need to import them yourself: `terminus drush afba1bef-c07f-4e0b-ace7-496917014603.dev -- config:import`
+     * At this time our pipelines are not import configs automatically so will need to import them yourself: `terminus drush XXXXXX-XXXX-XXXX-XXXX-XXXXXX.dev -- config:import` - replace X's with correct ID
   11. Login to the Pantheon Dev site and clear caches, then check for your changes. If everything is there you can go back and delete your branch in GitLab and locally.
 
 
