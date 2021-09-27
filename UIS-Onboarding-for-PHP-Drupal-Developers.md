@@ -6,10 +6,10 @@ This document provides the necessary information to setup a new developer to con
 
 * **[Resources](#resources)**
   * [VPN](#vpn)
-    * [DUO](#duo)
-  * [Gitlab](#gitlab)
-    * [SSH Key Gen](#ssh-key-gen)
-  * [Git](#git)
+  * [DUO](#duo)
+  * [SSH Key Gen](#ssh-key-gen)
+  * [GitHub](#github)
+  * [GitLab](#gitlab)
   * [Pantheon](#pantheon)
 * **[Tools](#tools)**
   * [Homebrew](#homebrew)
@@ -49,22 +49,24 @@ CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't alrea
 
 CU suggests using the DUO app for multi-factor authentication with its systems. The DUO app can also be utilized for MFA with other software as well; such as CU's Gitlab system. Go here to get instructions for installing and setting up DUO for CU: [CU DUO](https://www.cu.edu/docs/duo-vpn)
 
+### SSH Key Gen
+You will need to setup a local SSH key to use with GitLab, GitHub and Pantheon. Follow the instruction in CU's [Gitlab](https://support.gitlab.cu.edu/getting-started/ssh/) (VPN required) or [GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) . *Recommended not to use a passphrase as that may interfere with some processes*
+
+### GitHub
+
+Because Pantheon cannot access a GitLab instance that requires a VPN connection, we host our upstream at [https://github.com/cu-uis/cu-starterkit-project](https://github.com/cu-uis/cu-starterkit-project). The structure of this is modeled after [https://github.com/utdk/](https://github.com/utdk/). 
+
+GitHub does not use a CU specific account. Anyone with access to GitHub can collaborate in issue discussion or suggest Pull Requests from a fork, but only members of the CU-UIS/CU Starter Kit Project can approve Pull Requests. You will need to share your personal GitHub account (or share a CU specific account you create for this project) with an existing member of the project or member of UIS managing the CU-UIS group to be granted access to the project.
+  
+> To push commits to GitHub, you will want to configure an SSH key on your local machine and add ONLY the public key to your GitHub account. We also recommend setting this account up with MFA.
+
 ### GitLab
 
-CU utilizes a private GitLab hosted solution located here: [CU GitLab](https://gitlab.cu.edu/). You will need to request access to the projects and repos necessary to do your work. The support for CU's GitLab can be located here: [CU GitLab Support](https://support.gitlab.cu.edu/).
+Each Drupal project hosted on Pantheon that is developed by UIS uses a GitLab project “in front of” the git repo of the dev site instance on Pantheon. Merges to master are deployed to Pantheon using secrets stored in GitLab’s CI/CD variables.
+
+CU utilizes a private GitLab hosted solution located here: [CU GitLab](https://gitlab.cu.edu/). You will need to connect to the VPN using the FullTunnel option to use both GitLab and Composer. You will need to request access to the projects and repos necessary to do your work. The support for CU's GitLab can be located here: [CU GitLab Support](https://support.gitlab.cu.edu/).
 
 To setup your account, follow the instructions here: [CU GitLab - Getting Started](https://support.gitlab.cu.edu/getting-started/).
-
-  > #### SSH Key Gen
-  >
-  > You will need to setup a local SSH key to use with GitLab, Git and Pantheon. Follow the instruction in CU's Gitlab for the [2048-bit RSA](https://support.gitlab.cu.edu/getting-started/ssh/). *Recommended not to use a passphrase as that may interfere with some processes*
-
-Each Drupal project hosted on Pantheon that is developed by UIS uses a GitLab project “in front of” the git repo of the dev site instance on Panhteon. Merges to master are deployed to Pantheon using secrets stored in GitLab’s CI/CD variables.
-
-### Git
-
-Because Patheon cannot access a GitLab instance that requires a VPN connection, we host our upstream at [https://github.com/cu-uis/cu-starterkit-project](https://github.com/cu-uis/cu-starterkit-project). The structure of this is modelled after [https://github.com/utdk/](https://github.com/utdk/). GitHub does not use a CU specific account. You will need to share your personal GitHub account or create a CU specific account to access this project.
-  > You will need to add your SSH public key, which you created above, to your account. We also recommend setting this account up with MFA.
 
 ### Pantheon
 
