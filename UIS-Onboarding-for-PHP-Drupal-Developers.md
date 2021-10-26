@@ -43,7 +43,7 @@ You need ensure these resources are setup locally and that you have proper acces
 
 CU use the Cisco VPN AnyConnect client to connect to its VPN. If you don't already have it installed you can install it here [CU helpdesk](https://www.cu.edu/docs/cisco-anyconnect-vpn-guide-mac-os-x).
 
-> Using Composer within UIS requires changing the VPN configuration from the default to use the FullTunnel option. We recommend using vpn02.cu.edu with the System-FullTunnel_MFA group. This requires Multi-Factor authentication, which CU uses the DUO app for(see below). Once DUO is setup, login with your CU credentials and verify through DUO.
+> Using GitLab within UIS requires using the VPN. We recommend using vpn02.cu.edu with the System-VPN-MFA group. This requires Multi-Factor authentication, which CU uses the DUO app for(see below). Once DUO is setup, login with your CU credentials and verify through DUO.
 
 #### DUO
 
