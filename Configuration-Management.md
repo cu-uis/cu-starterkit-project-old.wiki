@@ -1,3 +1,6 @@
+## UPDATE NEEDED
+Adjust for use of config splits -https://www.drupal.org/docs/contributed-modules/configuration-split/creating-a-simple-split-configuration-dev-modules-only
+
 Drupal provides User Interfaces (UI) that allow users with specific permission to modify many settings. These changes result in .yml files. YAML is a human-readable data-serialization language commonly used for configuration files. There are really only 3 options to manage these YAML changes. 
 
 1. Lock users out of the UIs that result in YAML changes 
