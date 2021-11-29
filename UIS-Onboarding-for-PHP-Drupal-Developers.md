@@ -226,6 +226,7 @@ Here are the typical steps for developing a new feature:
   8. Before doing a merge, you will need to grab any outstanding config changes from live. You can use terminus commands to export those to a temp directory and then SFTP in to get them locally. The following steps are an example to pull them locally and add the changes into your work.
      * `terminus drush XXXXXX-XXXX-XXXX-XXXX-XXXXXX.live -- config:export --destination=/tmp/drush-/config -y` - replace X's with correct ID
      * Connect with your SFTP client using Pantheon's connection info and copy the files locally.
+     * The admin user always is blocked on the live site for security reasons. If you want to use the admin user locally, unblock it with `ddev drush uublk admin` and reset the password with `ddev drush user:password admin "password"`.
      * Run a directory comparison and add/remove the changes to the codebase `/config`.
      * `git add <FILES>`
      * `git commit -m "Live config changes."`
