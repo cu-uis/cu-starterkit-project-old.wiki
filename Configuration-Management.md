@@ -1,5 +1,5 @@
 ## UPDATE NEEDED
-Adjust for use of config splits -https://www.drupal.org/docs/contributed-modules/configuration-split/creating-a-simple-split-configuration-dev-modules-only
+- [ ] Adjust for use of config splits -https://www.drupal.org/docs/contributed-modules/configuration-split/creating-a-simple-split-configuration-dev-modules-only
 
 ***
 
