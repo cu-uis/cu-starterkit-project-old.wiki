@@ -20,7 +20,23 @@ While most branches can be tested locally before creating a MR, occasionally you
 1. `git push pantheon 56-f`
 1. Create the Multidev instance in the Pantheon Dashboard or ``
 
-## Upstream Repository
+## Working with the Upstream Repository
+
+Do NOT commit a composer.lock to the Upstream or add the composer.lock to the .gitignore.
+
+Pantheon's documentation about this has been unclear, but Greg Andersen has confirm that the composer.lock should NEVER be part of the upstream. Because it will be created by each site, including it will result in constant merge conflicts. Unfortunately the composer.lock can not be added to the .gitignore either as that causes a different type of error during the build.
+
+Instead, add the composer.lock to .git/info/exclude.
+
+1. Open .git/info/exclude
+1. Add 
+```
+# Ignore composer.lock to avoid site level conflicts #
+composer.lock
+```
+1. Save the .git/info/exclude
+
+This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
 Core Updates:
 1. Use `composer update drupal/core "drupal/core-*" --with-all-dependencies` or update to a specific version in https://github.com/cu-uis/cu-starterkit-project/blob/master/upstream-configuration/composer.json#L14
