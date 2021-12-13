@@ -1,24 +1,8 @@
-Each site managed by UIS with this upstream that requires additional modules, custom theming or configuration will need a project defined in GitLab with a Pipeline to deploy commits and merges to the master branch of the Gitlab repository to the master branch of the dev instance of the Pantheon site.  The Pipeline configuration is a variation on what Pantheon's Andrew Taylor documented at https://about.gitlab.com/2019/03/26/connecting-gitlab-and-pantheon-streamline-wordpress-drupal-workflows.
-
-Pantheon limits the branch name length that can be used to create a Multidev environment. To streamline the process of creating a Multidev environment, use a [GITLAB ISSUE #]-[TYPE CODE] pattern that results in branches names like 55-s, 56-f, 57-m or 58-b
-
-Type Codes:
-* s - security
-* f - feature
-* m - maintenance (configuration updates, non-security module updates, etc)
-* b - bug fixes
+Each site managed by UIS with this upstream that requires additional modules, custom theming or configuration will need a site specific project defined. This can be done with just the Pantheon development instance, but most system projects use GitLab with a Pipeline to deploy commits and merges to the master branch of the Gitlab repository which is then deployed to the master branch of the Pantheon development instance.  The Pipeline configuration for online.cu.edu is a variation on what Pantheon's Andrew Taylor documented at https://about.gitlab.com/2019/03/26/connecting-gitlab-and-pantheon-streamline-wordpress-drupal-workflows.
 
 ## Site Specific Repository
 
-1. Clone the site from GitLab
-1. Run `composer install`
-1. Configure DDEV (optional)
-1. [Add `pantheon` as an additional remote](https://pantheon.io/docs/guides/collaborative-development#add-the-pantheon-site-as-a-git-remote)
-
-While most branches can be tested locally before creating a MR, occasionally you may want to create a Multidev instance to more thoroughly test the changes. 
-
-1. `git push pantheon 56-f`
-1. Create the Multidev instance in the Pantheon Dashboard or ``
+https://github.com/cu-uis/cu-starterkit-project/wiki/UIS-Onboarding-for-PHP-Drupal-Developers#branch
 
 ## Working with the Upstream Repository
 
@@ -38,10 +22,12 @@ composer.lock
 
 This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
+https://pantheon.io/docs/integrated-composer
+
 Core Updates:
 1. Use `composer update drupal/core "drupal/core-*" --with-all-dependencies` or update to a specific version in https://github.com/cu-uis/cu-starterkit-project/blob/master/upstream-configuration/composer.json#L14
 1. Commit the updates to the composer.json (composer.lock is ignored in this repo and recreated by Pantheon for each site project)
 1. Push the changes to master (or create a branch and merge to master)
 1. Apply the upstream changes to each site using the Pantheon Dashboard or `terminus upstream:updates:apply --updatedb --accept-upstream -- <site>.<env>`
 
-Common Module Updates:
+## Using a Module Version that is Different from the Upstream
