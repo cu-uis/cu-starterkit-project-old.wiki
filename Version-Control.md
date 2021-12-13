@@ -29,11 +29,12 @@ Pantheon's documentation about this has been unclear, but Greg Andersen has conf
 Instead, add the composer.lock to .git/info/exclude.
 
 1. Open .git/info/exclude
-1. Add ```
+2. Add 
+```
 # Ignore composer.lock to avoid site level conflicts #
 composer.lock
 ```
-1. Save the .git/info/exclude
+3. Save the .git/info/exclude
 
 This has to be done for each project as it isn't committed to the repo like changes to the .gitignore.
 
